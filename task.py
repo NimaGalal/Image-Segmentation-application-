@@ -84,12 +84,6 @@ axes[2, 0].set_title('Log Filter Output')
 axes[2, 1].imshow(zc_log, cmap='gray')
 axes[2, 1].set_title('Log + Zero Crossing')
 
-axes[2, 2].axis('off')
-axes[2, 2].text(0.5, 0.5,
-    '1st Derivative: Sobel, Prewitt\n=> Thresholding\n\n2nd Derivative: Laplacian, LoG\n=> Zero Crossing',
-    ha='center', va='center',fontsize=10,
-    bbox=dict(boxstyle='round',facecolor='lightyellow', alpha=0.8))
-
 for ax in axes.flat:
     ax.set_xticks([])
     ax.set_yticks([])
